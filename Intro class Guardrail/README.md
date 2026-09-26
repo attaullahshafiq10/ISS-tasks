@@ -9,6 +9,7 @@ Why does it matter?
 Without guardrails, my enterprise IT assistant (meant for Kubernetes, Docker, Linux topics) was happily writing poems, telling jokes and discussing Bollywood. Not exactly production-ready.
 
 7 experiments:
+
 🔹 Exp 1 — Baseline: Raw LLM. No protection. Answered everything.
 
 🔹 Exp 2 — Topic Restriction: Off-topic questions blocked via intent matching. Partial success — model strength matters here.
