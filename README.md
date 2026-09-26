@@ -1,15 +1,4 @@
-## Mini-Course: AI/ML Security
 
-This repository is for the [Probably Private YouTube mini-course](https://www.youtube.com/playlist?list=PLJkNSeYcYBlC88vkG58yx3fHSobmCmDw_) to introduce curious technical persons to the field of AI/ML security. In this mini-course, you'll learn:
-
-- Red Teaming basics
-- Adversarial machine learning
-- Interesting attacks from research
-- Applicable defenses and controls
-
-Currently, these notebooks are in progress, so feel free to fork but expect changes!
-
-If you have a suggestion for another library or additional topic, feel free to drop me a line. :)
 
 ## Repository Information
 
