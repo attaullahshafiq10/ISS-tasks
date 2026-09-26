@@ -65,7 +65,3 @@ To have a look at an earlier version of the course which will work on older vers
 ### Corrections?
 
 If you find any issues in these code examples, feel free to submit an Issue or Pull Request. I appreciate your input!
-
-### Questions?
-
-Reach out to @kjam here or [via the Probably Private contact options](https://probablyprivate.com/about/).
