@@ -60,7 +60,6 @@ This repository will introduce external submodules with modifications (coming so
 - [ModelExtraction](https://github.com/ftramer/Steal-ML)
 - [EvadeML-Zoo](https://github.com/mzweilin/EvadeML-Zoo)
 
-To have a look at an earlier version of the course which will work on older versions of Python, check out the [original course repository (2019)](https://resources.oreilly.com/live-training/security-for-machine-learning).
 
 ### Corrections?
 
