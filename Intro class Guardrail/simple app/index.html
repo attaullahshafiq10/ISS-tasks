@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guardrails Chatbot – Experiment Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <h1>🛡️ Guardrails Lab</h1>
+        <p class="subtitle">Enterprise IT Assistant</p>
+      </div>
+
+      <section class="panel">
+        <h2>1. API Setup</h2>
+        <label>Provider</label>
+        <select id="provider">
+          <option value="groq">Groq (free tier recommended)</option>
+          <option value="nvidia">NVIDIA NIM</option>
+          <option value="openai">OpenAI-compatible</option>
+        </select>
+
+        <label>API Key</label>
+        <input type="password" id="apiKey" placeholder="Paste your key here" autocomplete="off" />
+
+        <label>Model</label>
+        <input type="text" id="model" value="llama-3.3-70b-versatile" />
+        <small id="modelHint">Groq example: llama-3.3-70b-versatile</small>
+      </section>
+
+      <section class="panel">
+        <h2>2. Choose Guardrail Mode</h2>
+        <div class="mode-list" id="modeList">
+          <!-- filled by JS -->
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>3. Current Mode Info</h2>
+        <div id="modeInfo" class="mode-info">
+          Select a mode to see what it does.
+        </div>
+      </section>
+
+      <section class="panel actions">
+        <button id="clearChat" class="btn secondary">Clear Chat</button>
+        <button id="exportChat" class="btn secondary">Export Chat</button>
+      </section>
+
+      <footer class="sidebar-footer">
+        <small>Pure frontend • Deploy on Netlify / Vercel / GitHub Pages</small>
+      </footer>
+    </aside>
+
+    <!-- Main chat area -->
+    <main class="chat-area">
+      <header class="chat-header">
+        <div>
+          <strong id="activeModeName">Baseline (No Guardrails)</strong>
+          <span id="statusDot" class="dot offline"></span>
+        </div>
+        <div class="header-actions">
+          <button id="toggleSidebar" class="btn icon" title="Toggle menu">☰</button>
+        </div>
+      </header>
+
+      <div class="messages" id="messages">
+        <div class="msg bot">
+          <div class="bubble">
+            <p>👋 Welcome to the <strong>Guardrails Experiment Lab</strong>.</p>
+            <p>1. Paste your API key (Groq is free &amp; easy).<br>
+               2. Pick a guardrail mode on the left.<br>
+               3. Start chatting and compare how the rails behave.</p>
+            <p>This is a lightweight frontend version of the NeMo Guardrails notebook. Client-side filters + system prompts approximate the Colang rails.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="composer">
+        <textarea id="userInput" rows="1" placeholder="Type your message… (Enter to send, Shift+Enter for new line)"></textarea>
+        <button id="sendBtn" class="btn primary">Send</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
