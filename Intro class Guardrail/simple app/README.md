@@ -1,5 +1,7 @@
 # 🛡️ Guardrails Chatbot – Experiment Lab
 
+https://bright-ganache-edf231.netlify.app/ 
+
 A **simple, pure-frontend** chatbot that lets you experiment with different levels of guardrails (inspired by the NeMo Guardrails notebook).
 
 No Jupyter, no Python server required. Just open the HTML file or deploy to Netlify / Vercel / GitHub Pages.
