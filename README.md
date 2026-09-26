@@ -2,20 +2,8 @@
 
 ## Repository Information
 
-This project contains the Jupyter Notebooks and the associated requirements file for Katharine Jarmul's AI/ML Security Mini-Course. It contains exercises (/notebooks) and solutions (/solutions), as well as any data or files needed (/data).
+This project contains the Jupyter Notebooks and the associated requirements files. It contains exercises (/notebooks) and solutions (/solutions), as well as any data or files needed (/data).
 
-To have a look at an earlier version of the course which will work on older versions of Python, check out the [original course repository (2019)](https://resources.oreilly.com/live-training/security-for-machine-learning).
-
-Shield: [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
-
-This work is licensed under a
-[Creative Commons Attribution-ShareAlike 4.0 International License][cc-by-sa].
-
-[![CC BY-SA 4.0][cc-by-sa-image]][cc-by-sa]
-
-[cc-by-sa]: http://creativecommons.org/licenses/by-sa/4.0/
-[cc-by-sa-image]: https://licensebuttons.net/l/by-sa/4.0/88x31.png
-[cc-by-sa-shield]: https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg
 
 ### Local Installation
 
