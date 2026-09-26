@@ -1,5 +1,4 @@
-Here’s a ready-to-use **Experiment Guide** for your chatbot.  
-Just copy-paste the messages one by one and switch modes on the left.
+
 
 ---
 
